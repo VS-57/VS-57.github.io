@@ -19,12 +19,12 @@
 <main class="wrap narrow">
 <div class="page-head">
   <h1>Privacy Policy</h1>
-  <p>Cardsight · Last updated November 27, 2026</p>
+  <p>Cardsight · Last updated December 28, 2026</p>
 </div>
 
 <div class="doc">
 <section class="card" id="summary"><h2>Summary</h2>
-<p>Your card statements are stored on your device and in your own iCloud. There are no accounts, no ads, no tracking and no analytics SDKs; <a href="#purchases">RevenueCat</a> records purchases and trials only. Apple Intelligence reads a statement first, on your device or in Apple's Private Cloud Compute, and Apple doesn't keep it. Only if Apple can't, and only with your permission, the statement (the PDF file and its text) goes to our server, which has it read by an AI model from Anthropic (Claude) or, as a backup, Google (Gemini). Nothing you send is used to train AI models. Our server doesn't store your statements. The AI providers may keep request data for a short time to detect abuse.</p></section>
+<p>Your card statements are stored on your device and in your own iCloud. There are no accounts, no ads and no tracking across apps or websites. <a href="#purchases">RevenueCat</a>, the service that records purchases and trials, receives purchase and device details but nothing from your statements. Apple Intelligence reads a statement first, on your device or in Apple's Private Cloud Compute, and Apple doesn't keep it. Only if Apple can't, and only with your permission, the statement (the PDF file and its text) goes to our server, which has it read by an AI model from Anthropic (Claude) or, as a backup, Google (Gemini). Nothing you send is used to train AI models. Our server doesn't store your statements. The AI providers may keep request data for a short time to detect abuse.</p></section>
 
 <section class="card" id="stored"><h2>What the app stores</h2>
 <ul><li>The statements you add, their transactions, categories and your corrections.</li>
@@ -35,23 +35,30 @@
 <p><strong>Apple first.</strong> A statement is read by Apple Intelligence: Private Cloud Compute, or on your device. Apple doesn't keep the data.</p>
 <p><strong>Our server, only with your permission.</strong> If Apple can't read a statement and you allow it (setting "Best reading"), the statement is sent to our server: the file itself (the PDF, the photo or the scanned pages), together with the text the app extracted from it. A very large PDF is sent as compressed page images. For a password-protected PDF only the text is sent. Everything the statement prints goes to our server, including your card number, name and address. Our server sends the PDF to an AI model, which reads it as it is: Anthropic's Claude, and Google's Gemini as a backup, through their paid APIs, whose terms don't allow training on this data. Our server uses the text to check that the amounts the model reads are printed on the statement; when there is no PDF, the model reads the text. The providers may keep request data for a short time to detect abuse, under their own terms (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://ai.google.dev/gemini-api/terms">Google</a>).</p>
 <p><strong>Categories.</strong> With the same permission, merchant names (never amounts or dates) may be sent to our server to sort categories.</p>
-<p><strong>What our server keeps.</strong> A successful reading is not written to disk. The PDF is held in memory only while the statement is read and is never written to disk. The answer is held in memory for up to 10 minutes so a retried request gets the same answer; merchant-name categories are held in memory to avoid asking again. Failed readings are not kept either. Server logs contain only counts, timings and error codes, never statement text, merchant names or amounts.</p>
+<p><strong>What our server keeps.</strong> A successful reading is not written to disk. The PDF is held in memory only while the statement is read and is never written to disk. The answer is held in memory for up to 10 minutes so a retried request gets the same answer; merchant-name categories are held in memory to avoid asking again. Failed readings are not kept either. Server logs contain only counts, timings, model names and error codes, never statement text, merchant names or amounts. We also keep daily totals, for example how many statements were read per app version and language.</p>
+<p><strong>What comes with each request.</strong> The app version, the platform and the app language, and your IP address as with any connection. Our server uses the IP address in memory to limit how many requests one address can send.</p>
 <p>Choose "Apple only" (Apple's Private Cloud Compute, or this device when offline) or "This device only" in Settings → Reading and no statement, statement text or merchant name reaches us.</p></section>
 
 <section class="card" id="device-check"><h2>Device check and usage limits</h2>
-<p>Apple App Attest confirms requests come from the real app. We keep an anonymous key ID and a counter, nothing that identifies you. To apply daily reading limits, our server also counts how many statements each anonymous key ID sent that day; for Premium, it notes which anonymous key IDs used the same App Store subscription that day. These IDs are stored only as salted hashes, and the daily counts are deleted when the day ends.</p>
+<p>Apple App Attest confirms requests come from the real app. For this our server keeps a key ID created by Apple's App Attest for the app on your device, its public key, the date it was checked and a counter. They are not linked to your name, email or Apple Account. To apply daily reading limits, our server also counts how many statements each key ID sent that day; for Premium, it notes which key IDs used the same App Store subscription that day. These IDs are stored only as salted hashes, and the daily counts are deleted when the day ends. If our server is told that a Cardsight purchase was refunded, it keeps that transaction's number as a salted hash, so that the Premium limit no longer applies to it.</p>
 <p><strong>Reinstall check.</strong> So that deleting and reinstalling the app doesn't reset the free daily reading limit, our server uses Apple DeviceCheck: Apple stores two bits per device for us. They don't identify you or your device to us, count only for the current month, and are kept by Apple.</p></section>
 
 <section class="card" id="permissions"><h2>Permissions</h2>
-<p><strong>Notifications</strong> (optional): local reminders before a card payment is due and before subscriptions renew, scheduled on your device.</p></section>
+<p><strong>Notifications</strong> (optional): local reminders before a card payment is due and before subscriptions renew, scheduled on your device.</p>
+<p><strong>Camera</strong> (optional): only when you scan a paper statement. The scanned pages are read like any other statement, as described above.</p></section>
 
 <section class="card" id="purchases"><h2>Purchases (Cardsight Premium)</h2>
-<p>Cardsight Premium is an App Store subscription. Payment is handled by Apple; we never see your payment details. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to record purchases and trials, with your App Store purchase history for Cardsight and a random, anonymous user ID. It receives none of your statements or app data. To apply the Premium quota, the app may send our server a signed App Store transaction for Cardsight.</p></section>
+<p>Cardsight Premium is an App Store subscription. Payment is handled by Apple; we never see your payment details. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to record purchases and trials. The app contacts it when it starts, also if you never buy anything. RevenueCat receives:</p>
+<ul><li>your App Store purchase history for Cardsight, including trials;</li>
+<li>a random identifier created by the app, and the identifier Apple gives your device for our apps only (not the advertising identifier);</li>
+<li>technical details that come with each request: app version, device model, system version, language, App Store country and IP address.</li></ul>
+<p>It receives none of your statements, transactions, merchant names or budgets. The information is not linked to your name, email or Apple Account. To apply the Premium quota, the app may send our server a signed App Store transaction for Cardsight.</p></section>
 
 <section class="card" id="what-we-collect"><h2>Data that leaves your device, in short</h2>
 <ul><li><strong>Financial information</strong>: statements (the PDF file and its text) and merchant names, only with your permission, to read the statement and sort categories (see above). Not linked to you.</li>
 <li><strong>Purchase history</strong>: App Store purchases and trials of Cardsight, through Apple and RevenueCat, to provide Premium and see how subscriptions and trials perform. Not linked to your identity.</li>
-<li><strong>Device identifiers</strong>: the anonymous App Attest key ID (as a salted hash) and Apple's DeviceCheck bits, to prevent abuse and apply limits. Not linked to you.</li></ul>
+<li><strong>Device identifiers</strong>: the App Attest key ID (kept as a salted hash) and Apple's DeviceCheck bits, to prevent abuse and apply limits; and the two identifiers RevenueCat receives, to record purchases. Not linked to your identity.</li>
+<li><strong>Technical details</strong>: app version, language, IP address and, for RevenueCat, device model, system version and App Store country. Not linked to your identity.</li></ul>
 <p>None of this is used for tracking or advertising, sold, or combined with data from other companies.</p></section>
 
 <section class="card" id="third-parties"><h2>Service providers</h2>
@@ -60,7 +67,8 @@
 <section class="card" id="choices"><h2>Your choices and rights</h2>
 <ul><li><strong>Withdraw permission</strong> at any time: Settings → Reading → "Apple only" or "This device only". The app then sends no statements, statement text or merchant names to our server.</li>
 <li><strong>Delete your data</strong>: Settings → Delete all data removes everything the app stores on your device and in your iCloud. Deleting the app also removes it from the device.</li>
-<li><strong>Data on our server</strong> is not linked to you, so we can't find one person's copy. It is deleted on the schedule above: answers in memory after at most 10 minutes, daily counts at the end of the day.</li>
+<li><strong>Data on our server</strong> is not linked to you, so we can't find one person's copy. Answers in memory are deleted after at most 10 minutes and daily counts at the end of the day. The hashed key ID with its counter stays, because the device check needs it.</li>
+<li><strong>Data at RevenueCat</strong> stays there when you delete the app. You can ask us about it or ask us to delete it at the address below. Because it isn't linked to your name or email, we may need details such as the date of your purchase to find it.</li>
 <li>For any other request about your data, including your rights under GDPR or Turkey's KVKK (access, correction, deletion, objection), email us at the address below.</li></ul></section>
 
 <section class="card" id="contact"><h2>Contacting us</h2>
