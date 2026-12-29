@@ -2,13 +2,15 @@
 <title>WiFiPulse Privacy</title><meta name="description" content="Privacy policy of the WiFiPulse app for iPhone, iPad and Mac."><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <header><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"><path d="M3 9.5a13 13 0 0 1 18 0"/><path d="M6.5 13a8 8 0 0 1 11 0"/><circle cx="12" cy="18" r="1.6" fill="#38bdf8" stroke="none"/></svg></div><h1>Privacy Policy</h1></header>
-<p class="tag">WiFiPulse · Last updated December 24, 2026</p>
+<p class="tag">WiFiPulse · Last updated December 30, 2026</p>
 <nav><a href="index.html">Support</a><a href="#mac">Mac</a><a href="#tr">Türkçe</a></nav>
 
-<section><h2>Summary</h2><p>WiFiPulse collects no personal data. Your test results stay on your device. There are no accounts, no ads, no analytics and no tracking, and we run no server of our own.</p></section>
+<section><h2>Summary</h2><p>Your test results stay on your device. There are no accounts, no ads and no tracking across apps or websites, and we run no server of our own. From version 1.1 the iPhone and iPad app sends a small amount of information to RevenueCat, the service that handles WiFiPulse Pro: your purchase, and how the Pro screen is used. It does not include your name, your email or anything about your connection tests. The details are below.</p></section>
 
 <section><h2>What the app stores on your device</h2>
 <ul><li>Test results: date, test mode, download and upload speed, ping, jitter, packet loss, bufferbloat, DNS time, router ping, and the score.</li>
+<li>Outage tests: every ping of the test, the outages and their likely cause.</li>
+<li>What you type for the report to your provider: provider name, customer number and contract speeds.</li>
 <li>The optional room name you type before a test.</li>
 <li>The local IP address of your device and the public IP address seen by the speed test server, saved with each result so you can tell networks apart.</li>
 <li>Your settings.</li></ul>
@@ -19,6 +21,8 @@
 <ul><li>downloads and uploads test data to <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>'s public speed test servers (speed.cloudflare.com) and asks them for the public IP address they see;</li>
 <li>sends ping messages to Cloudflare's 1.1.1.1, and to Google's 8.8.8.8 only if 1.1.1.1 does not answer;</li>
 <li>looks up random, made-up names under apple.com, google.com, cloudflare.com, wikipedia.org and amazon.com through your network's DNS server, to time DNS;</li>
+<li>in the Gaming test, and while its list of regions is on screen, sends ping messages to public Amazon Web Services addresses in 13 regions of the world;</li>
+<li>in an outage test, sends a small ping every two seconds to 1.1.1.1 or 8.8.8.8 and to your router, for as long as you run it with the app open;</li>
 <li>pings your own router on your local network (only if you allow Local Network access).</li></ul>
 <p>Like any internet connection, these servers see your public IP address and the test traffic. No test results, no room names and nothing that identifies you is sent with it. We have no access to these servers' logs.</p></section>
 
@@ -31,19 +35,32 @@
 <li><strong>Current traffic.</strong> The app shows how much data your Mac is receiving and sending, from the system's own counters. It does not see what the data is or where it goes.</li>
 <li><strong>PDF report and CSV files</strong> are saved only where you choose. Nobody receives them unless you send them.</li></ul></section>
 
-<section><h2>Purchases</h2><p>Any optional in-app purchase is handled entirely by Apple through the App Store. We never see your payment details.</p></section>
+<section><h2>WiFiPulse Pro and usage information (RevenueCat)</h2>
+<p>WiFiPulse Pro is a one-time in-app purchase through the App Store. From version 1.1 for iPhone and iPad we use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to confirm it and to get simple statistics about the Pro screen. RevenueCat receives:</p>
+<ul><li>your App Store purchase information for WiFiPulse, and whether Pro is unlocked;</li>
+<li>a random identifier created by the app, and the identifier Apple gives your device for our apps only (not the advertising identifier);</li>
+<li>how often the Pro screen was shown, what opened it, and whether a purchase was started;</li>
+<li>technical details that come with each request: app version, device model, system version, language, App Store country and IP address.</li></ul>
+<p>It receives none of your test results, room names, outage records, saved IP addresses or report details. We use this information to provide WiFiPulse Pro and to improve the app. It is not linked to your name, email or Apple Account, it is not used for advertising, and we don't sell it or combine it with data from other companies. Payment is handled by Apple; we never see your payment details.</p>
+<p>Information already sent to RevenueCat stays there when you delete the app. You can ask us about it or ask us to delete it at the address below. Because it isn't linked to your name or email, we may need details such as the date of your purchase to find it.</p></section>
 
 <section><h2>Contacting us</h2><p>If you email us, we use your message and email address only to answer you. Contact: <a href="mailto:info@enucuzsistem.com">info@enucuzsistem.com</a></p></section>
 
-<section><h2>Children</h2><p>WiFiPulse does not collect personal data from anyone, including children.</p></section>
+<section><h2>Children</h2><p>WiFiPulse is not directed at children and does not knowingly collect personal data from them.</p></section>
 
 <section><h2>Changes</h2><p>If this policy changes, the new version will be published on this page with a new date.</p></section>
 
 <section id="tr" lang="tr"><h2>Gizlilik Politikası (Türkçe)</h2>
-<p>WiFiPulse hiçbir kişisel veri toplamaz. Test sonuçları, yazdığınız oda adları, her sonuçla kaydedilen yerel ve genel IP adresi ile ayarlarınız yalnızca cihazınızda durur; bize ya da başka birine gönderilmez. Hesap, reklam, analiz veya takip yoktur, kendi sunucumuz yoktur. Verilerinizi Ayarlar'dan CSV olarak dışa aktarabilir ya da silebilirsiniz.</p>
-<p>Ölçüm için test sırasında Cloudflare'in açık hız testi sunucularına (speed.cloudflare.com) veri indirilip yüklenir ve bu sunuculara görünen genel IP adresiniz sorulur; 1.1.1.1 adresine, yanıt vermezse yalnızca o zaman Google'ın 8.8.8.8 adresine ping atılır; DNS süresi için apple.com, google.com, cloudflare.com, wikipedia.org ve amazon.com altında rastgele adlar ağınızın DNS sunucusuna sorulur; izin verirseniz yerel ağınızdaki modeminize ping atılır. Bu sunucular, her internet bağlantısında olduğu gibi genel IP adresinizi ve test trafiğini görür; sonuçlarınız ya da sizi tanıtan bir bilgi gönderilmez.</p>
+<p>Test sonuçları, kesinti kayıtları, rapor için yazdığınız sağlayıcı ve abone bilgileri, yazdığınız oda adları, her sonuçla kaydedilen yerel ve genel IP adresi ile ayarlarınız yalnızca cihazınızda durur; bize ya da başka birine gönderilmez. Hesap ve reklam yoktur, uygulamalar veya siteler arasında takip yapılmaz, kendi sunucumuz yoktur. 1.1 sürümünden itibaren iPhone ve iPad uygulaması, WiFiPulse Pro için kullandığımız RevenueCat hizmetine az miktarda bilgi gönderir; ayrıntısı aşağıda. Verilerinizi Ayarlar'dan CSV olarak dışa aktarabilir ya da silebilirsiniz.</p>
+<p>Ölçüm için test sırasında Cloudflare'in açık hız testi sunucularına (speed.cloudflare.com) veri indirilip yüklenir ve bu sunuculara görünen genel IP adresiniz sorulur; 1.1.1.1 adresine, yanıt vermezse yalnızca o zaman Google'ın 8.8.8.8 adresine ping atılır; DNS süresi için apple.com, google.com, cloudflare.com, wikipedia.org ve amazon.com altında rastgele adlar ağınızın DNS sunucusuna sorulur; Oyun testinde ve bölge listesi ekrandayken dünyanın 13 bölgesindeki herkese açık Amazon Web Services adreslerine ping atılır; kesinti testinde, uygulama açık kaldığı sürece iki saniyede bir 1.1.1.1 ya da 8.8.8.8 adresine ve yönlendiricinize küçük bir ping gönderilir; izin verirseniz yerel ağınızdaki modeminize ping atılır. Bu sunucular, her internet bağlantısında olduğu gibi genel IP adresinizi ve test trafiğini görür; sonuçlarınız ya da sizi tanıtan bir bilgi gönderilmez.</p>
 <p><strong>Mac uygulaması:</strong> Uygulama açıkken, yalnızca menü çubuğunda görünürken de, iki saniyede bir 1.1.1.1 adresine (yanıt vermezse 8.8.8.8 adresine) ve izin verirseniz kendi yönlendiricinize küçük bir ping gönderir; bunu istediğiniz zaman uygulamadan duraklatabilirsiniz. Son 24 saatin dakikalık ping özeti, son 30 günün internet kesintileri ile olası nedenleri ve sizin kaydettiğiniz noktaların adı ile sinyal gücü yalnızca Mac'inizde durur; ping ve kesinti geçmişini Canlı ekranından temizleyebilir, noktaları tek tek silebilirsiniz. macOS, Wi-Fi ağ adlarını yalnızca konum erişimi olan uygulamalara gösterir: WiFiPulse bu izni yalnızca "Ağ adını göster" düğmesine bastığınızda ister, başka bir şey için kullanmaz, nerede olduğunuzu okumaz veya saklamaz; izin vermeseniz de uygulamanın geri kalanı çalışır. Sinyal gücü, kanallar ve çevredeki ağların adları yalnızca ekranda gösterilir, kaydedilmez ve gönderilmez. Anlık trafik, sistemin sayaçlarından okunur; verinin ne olduğu veya nereye gittiği görülmez. PDF raporu ve CSV dosyaları yalnızca sizin seçtiğiniz yere kaydedilir.</p>
-<p>İsteğe bağlı satın almalar tamamen Apple tarafından App Store üzerinden yapılır; ödeme bilgilerinizi görmeyiz. Bize e-posta gönderirseniz adresinizi yalnızca size cevap vermek için kullanırız: <a href="mailto:info@enucuzsistem.com">info@enucuzsistem.com</a></p></section>
+<p>WiFiPulse Pro tek seferlik bir App Store satın alımıdır. 1.1 sürümünden itibaren iPhone ve iPad uygulamasında satın almayı doğrulamak ve Pro ekranıyla ilgili basit istatistikler almak için <a href="https://www.revenuecat.com/privacy">RevenueCat</a> hizmetini kullanırız. RevenueCat şunları alır:</p>
+<ul><li>WiFiPulse için App Store satın alma bilgileriniz ve Pro'nun açık olup olmadığı;</li>
+<li>uygulamanın oluşturduğu rastgele bir kimlik ve Apple'ın cihazınıza yalnızca bizim uygulamalarımız için verdiği kimlik (reklam kimliği değildir);</li>
+<li>Pro ekranının kaç kez gösterildiği, nereden açıldığı ve satın almanın başlatılıp başlatılmadığı;</li>
+<li>her istekle gelen teknik bilgiler: uygulama sürümü, cihaz modeli, sistem sürümü, dil, App Store ülkesi ve IP adresi.</li></ul>
+<p>Test sonuçlarınız, oda adlarınız, kesinti kayıtlarınız, kayıtlı IP adresleriniz ve rapor bilgileriniz gönderilmez. Bilgiler adınızla, e-postanızla veya Apple Hesabınızla ilişkilendirilmez, reklam için kullanılmaz, satılmaz ve başka şirketlerin verileriyle birleştirilmez. Ödemeyi Apple yapar; ödeme bilgilerinizi görmeyiz. Uygulamayı sildiğinizde RevenueCat hizmetine daha önce gönderilen bilgiler orada kalır; sormak veya sildirmek için aşağıdaki adresten bize yazabilirsiniz.</p>
+<p>Bize e-posta gönderirseniz adresinizi yalnızca size cevap vermek için kullanırız: <a href="mailto:info@enucuzsistem.com">info@enucuzsistem.com</a></p></section>
 
 <footer>© 2026 Osman Cengeri</footer>
 </main></body></html>
